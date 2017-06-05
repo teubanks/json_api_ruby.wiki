@@ -1,1 +1,1 @@
-Sup. lol
+[Basic Usage](https://github.com/teubanks/json_api_ruby/wiki/Basic-Usage)
